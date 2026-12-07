@@ -1,0 +1,12 @@
+:root{color-scheme:light dark;--fundo:#f6f8f3;--texto:#1e2419;--fraco:#5d6556;--verde:#4b7419;--linha:#d5dbcd}
+@media(prefers-color-scheme:dark){:root{--fundo:#191d16;--texto:#e8ece3;--fraco:#a7af9e;--verde:#a5cc6c;--linha:#353c2f}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fundo);color:var(--texto);font:17px/1.65 "Segoe UI",system-ui,sans-serif}
+main{max-width:680px;margin:0 auto;padding:56px 22px 72px}
+img{width:104px;height:104px;display:block}
+h1{font-size:2.2rem;line-height:1.2;margin:18px 0 6px}
+h2{font-size:1.2rem;margin:36px 0 6px}
+.slogan,footer{color:var(--fraco)}
+a{color:var(--verde)}
+li{margin:6px 0}
+footer{margin-top:48px;padding-top:18px;border-top:1px solid var(--linha);font-size:.92rem}
